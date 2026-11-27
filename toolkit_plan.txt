@@ -1,0 +1,55 @@
+
+PERSONAL MINI-TOOLKIT
+PLP PYTHON WEEK 8 FINAL PROJECT
+
+1. TOOLS
+
+Tool 1: Smart Calculator
+This tool allows users to add, subtract, multiply and divide two numbers.
+Concepts: Variables, user input, conditionals, calculations and f-strings.
+
+Tool 2: To-Do List Manager
+This tool allows users to add, view and remove tasks from a list.
+Concepts: Lists, loops, conditionals, user input and f-strings.
+
+Tool 3: Number Guessing Game
+This tool allows users to guess a secret number until they find the correct answer.
+Concepts: While loops, conditionals, variables and user input.
+
+2. EXACT MENU TEXT
+
+====================================
+       PERSONAL MINI-TOOLKIT
+====================================
+Welcome! Choose a tool to get started.
+
+1. Smart Calculator
+2. To-Do List Manager
+3. Number Guessing Game
+4. Quit
+
+Enter your choice (1-4):
+
+3. PROGRAM FLOW
+
+The program displays a menu when it starts.
+The user selects a tool using its number.
+The selected tool runs.
+After the tool finishes, the main menu appears again.
+The program ends when the user selects Quit.
+
+4. INVALID INPUT
+
+If the user enters an option that is not available,
+the program displays a polite error message and
+returns to the main menu.
+
+5. PROGRAMMING CONCEPTS
+
+Variables: Store user input and results.
+Input and output: Communicate with the user.
+Conditionals: Make decisions based on choices.
+Loops: Repeat the menu and guessing game.
+Lists: Store and manage tasks.
+F-strings: Display friendly messages.
+Comments: Explain how each tool works.
